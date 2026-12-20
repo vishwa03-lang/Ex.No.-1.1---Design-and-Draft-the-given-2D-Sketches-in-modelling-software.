@@ -50,7 +50,8 @@ step 7:
 ## OUTPUT:
 
  <img width="1920" height="1080" alt="Screenshot 2026-11-16 213816" src="https://github.com/user-attachments/assets/ac7a93d8-3cb5-488b-bea8-fb334dca43dd" />
- <img width="1920" height="1080" alt="Screenshot 2026-11-16 213958" src="https://github.com/user-attachments/assets/bbca4a31-6bff-43da-9295-5fd54f3ecd25" />
+ <img width="1427" height="822" alt="Screenshot 2026-12-20 184524" src="https://github.com/user-attachments/assets/54154c06-bcbf-425f-9a6b-6e8169d6c5c5" />
+
 
 
 
