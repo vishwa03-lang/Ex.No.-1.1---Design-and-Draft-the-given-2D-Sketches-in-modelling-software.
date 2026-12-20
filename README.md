@@ -21,7 +21,7 @@ step 1:
 step 2:
 1. Then draw a small circle on the circumference of the circle of 12mm.
 2. then select one of that circle and give circular pattern to mirror it.
-4. Trim all the unwanted parts. 
+3. Trim all the unwanted parts. 
 
 step 3:
 1. From the centre of the circle draw a line to 65mm and draw a circle there of 32mm and 20mm.
@@ -31,7 +31,7 @@ step 3:
 step 4:
 1. Draw a circle of 128mm to make a tangent of it.
   
-3. trim the unwamted curves.
+2. trim the unwamted curves.
 
 step 5:
 1.Again draw a circle of 40mm and tangent it and trim the unwanted parts.
@@ -44,7 +44,7 @@ step 6:
 
 step 7:
 1. Then mirror it on the other side.
-3. Then it becomes a full complete drawing.
+2. Then it becomes a full complete drawing.
    
  
 ## OUTPUT:
